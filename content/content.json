@@ -20,7 +20,7 @@
   },
   "hero": {
     "navLabel": "Hjem",
-    "titleLine1": "Ditt eget kontor.!",
+    "titleLine1": "Ditt eget kontor!",
     "titleLine2": "Et større fellesskap.",
     "subtitle": "Du får privatlivet og profesjonaliteten ved ditt eget kontor – uten ulempene ved å drive et helt kontor alene.",
     "button": {
@@ -28,7 +28,7 @@
       "link": "#kontakt"
     },
     "secondaryLinkText": "Se mer",
-    "image": "/uploads/1790081536183-90aaeba8.jpg",
+    "image": "/uploads/1796290298398-9c588a79.jpg",
     "stats": [
       {
         "icon": "fa-regular fa-building",
@@ -150,7 +150,7 @@
         "text": "Bli kjent med fellesskapet",
         "link": "#kontakt"
       },
-      "image": "/uploads/1790082190176-cda0d9be.jpg",
+      "image": "/uploads/1796290051577-75e27969.jpg",
       "imageAlt": "Fellesskap i Ferrobygget",
       "imagePosition": "left",
       "items": [
@@ -181,7 +181,7 @@
       "anchor": "ulefoss",
       "theme": "white",
       "title": "Midt i det som skjer på Ulefoss",
-      "text": "Ferrobygget ligger sentralt på Ulefoss, tett på utviklingen rundt Fensfeltet. For bedrifter som allerede jobber mot Fensfeltet – eller ønsker å posisjonere seg for mulighetene som kan komme – gir Ferrobygget en naturlig base.",
+      "text": "Ferrobygget ligger sentralt på Ulefoss, tett på utviklingen rundt Fensfeltet. For bedrifter som allerede jobber mot Fensfeltet, eller ønsker å posisjonere seg for mulighetene som kan komme – er Ferrobygget en naturlig base.",
       "button": {
         "text": "Les mer om området",
         "link": "#kontakt"
@@ -199,7 +199,7 @@
         },
         {
           "title": "Fensenteret",
-          "text": "er allerede en del av Ferrobygget.",
+          "text": "Fensenteret Nasjonalt Kompetansesenter for kritiske mineraler er allerede en del av Ferrobygget.",
           "linkText": "",
           "link": ""
         }
